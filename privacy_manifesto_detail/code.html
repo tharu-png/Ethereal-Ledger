@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-container": "#ffffff",
+                    "on-tertiary-fixed-variant": "#ffdfa0",
+                    "primary-fixed": "#5f5e5e",
+                    "outline-variant": "#c6c6c6",
+                    "on-tertiary": "#ffdfa0",
+                    "on-primary-fixed-variant": "#e5e2e1",
+                    "on-background": "#1a1c1c",
+                    "on-error": "#ffffff",
+                    "surface-container-high": "#e8e8e8",
+                    "background": "#f9f9f9",
+                    "primary-container": "#3c3b3b",
+                    "outline": "#777777",
+                    "on-secondary": "#ffffff",
+                    "surface-bright": "#f9f9f9",
+                    "tertiary-container": "#956e00",
+                    "surface-variant": "#e2e2e2",
+                    "tertiary-fixed": "#795900",
+                    "on-primary-container": "#ffffff",
+                    "inverse-primary": "#c8c6c5",
+                    "tertiary-fixed-dim": "#5c4300",
+                    "inverse-on-surface": "#f1f1f1",
+                    "error-container": "#ffdad6",
+                    "on-error-container": "#410002",
+                    "surface-container": "#eeeeee",
+                    "tertiary": "#4e3800",
+                    "secondary-container": "#d6d4d3",
+                    "on-tertiary-fixed": "#ffffff",
+                    "on-surface": "#1a1c1c",
+                    "secondary-fixed": "#c8c6c6",
+                    "error": "#ba1a1a",
+                    "on-surface-variant": "#474747",
+                    "on-primary-fixed": "#ffffff",
+                    "surface-container-highest": "#e2e2e2",
+                    "secondary": "#5f5e5e",
+                    "on-primary": "#e5e2e1",
+                    "on-secondary-container": "#1b1c1c",
+                    "secondary-fixed-dim": "#acabab",
+                    "surface-tint": "#5f5e5e",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-surface": "#2f3131",
+                    "on-secondary-fixed-variant": "#3b3b3b",
+                    "primary": "#000000",
+                    "on-secondary-fixed": "#1b1c1c",
+                    "primary-fixed-dim": "#474646",
+                    "surface": "#f9f9f9",
+                    "surface-container-low": "#f3f3f3",
+                    "surface-dim": "#dadada"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; background-color: #f9f9f9; }
+        h1, h2, h3 { font-family: 'Manrope', sans-serif; }
+        .monastic-gradient {
+            background: linear-gradient(180deg, rgba(249, 249, 249, 0) 0%, rgba(243, 243, 243, 1) 100%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased">
+<!-- Top Navigation Anchor (Shared Component Mapping) -->
+<header class="fixed top-0 w-full z-50 bg-zinc-50/80 backdrop-blur-xl flex justify-between items-center px-6 py-4 w-full shadow-[0_20px_40px_rgba(0,0,0,0.04)]">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 transition-transform duration-200 hover:bg-zinc-200/50 p-2 rounded-full">
+<span class="material-symbols-outlined text-zinc-900" data-icon="arrow_back">arrow_back</span>
+</button>
+<span class="font-['Manrope'] font-bold tracking-tight text-xl text-zinc-900">Ethereal Ledger</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-full bg-zinc-200 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="professional portrait of a user with a neutral background, soft lighting, minimalist aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAE1J4UZ42ca88IS8t5NfNlA-Ozcjcwl9Z-IQTRpJrq56CzweojfjK3TPw5w5JGy2TJBrY-STE35nMbE_ycAYWan63Slqi6koCbRBPCHT0bqcdgW9zUabT2P5OQIqX3PHusBo3ALZNerJLD7C1-GrWso4F95HePKoIUCkbtVDgjhJp2U9cFvx3uVLAY0Spcj9lP1UltEuw1Ti562_9qkEn3sv6ETA3ViT_htk4ggAMVbLXCjkzWUMGejchDH--cOrGxKmqp8THdZFH2"/>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-screen-md mx-auto">
+<!-- Hero Section -->
+<section class="mb-16 mt-8">
+<div class="flex items-center gap-2 mb-4">
+<span class="material-symbols-outlined text-tertiary" data-icon="shield" style="font-variation-settings: 'FILL' 1;">shield</span>
+<span class="font-label text-[11px] font-semibold tracking-widest uppercase text-on-surface-variant">Data Sovereignty</span>
+</div>
+<h1 class="text-5xl font-extrabold tracking-tighter leading-none mb-6">The Privacy Manifesto</h1>
+<p class="text-xl text-on-surface-variant leading-relaxed font-body">
+                We believe your financial life belongs to you, and only you. Ethereal Ledger is not a cloud service—it is a digital vault built on the philosophy of absolute isolation.
+            </p>
+</section>
+<!-- Bento Philosophy Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
+<div class="bg-surface-container-lowest p-8 rounded-full flex flex-col justify-between aspect-square md:aspect-auto">
+<span class="material-symbols-outlined text-4xl mb-4" data-icon="cloud_off">cloud_off</span>
+<div>
+<h3 class="text-2xl font-bold tracking-tight mb-2">Zero-Server</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Your data never touches our infrastructure. We have no databases to breach because we store nothing on our end.</p>
+</div>
+</div>
+<div class="bg-surface-container-low p-8 rounded-full flex flex-col justify-between aspect-square md:aspect-auto">
+<span class="material-symbols-outlined text-4xl mb-4" data-icon="database">database</span>
+<div>
+<h3 class="text-2xl font-bold tracking-tight mb-2">Local-Only</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed">Every transaction, every ledger, and every secret is encrypted and stored exclusively on your hardware.</p>
+</div>
+</div>
+</div>
+<!-- Deep Dive Sections -->
+<div class="space-y-16">
+<!-- Section 1 -->
+<article class="relative pl-8 md:pl-16 border-l border-outline-variant/20">
+<div class="absolute -left-[13px] top-0 w-6 h-6 bg-surface border-4 border-primary rounded-full"></div>
+<h2 class="text-3xl font-bold tracking-tight mb-4">The Monastic Architecture</h2>
+<p class="text-lg text-on-surface-variant leading-relaxed mb-6">
+                    Traditional finance apps treat your data as a commodity to be synced, analyzed, and leveraged. Our architecture reverses this. We treat each user instance as a "Monastery"—a self-contained environment that does not communicate with the outside world except through your explicit command.
+                </p>
+<div class="bg-surface-container-high/30 p-6 rounded-xl">
+<ul class="space-y-4">
+<li class="flex gap-4">
+<span class="material-symbols-outlined text-tertiary" data-icon="check_circle">check_circle</span>
+<span class="text-sm font-medium">AES-256 Military Grade Encryption at rest.</span>
+</li>
+<li class="flex gap-4">
+<span class="material-symbols-outlined text-tertiary" data-icon="check_circle">check_circle</span>
+<span class="text-sm font-medium">Biometric locking required for every session.</span>
+</li>
+<li class="flex gap-4">
+<span class="material-symbols-outlined text-tertiary" data-icon="check_circle">check_circle</span>
+<span class="text-sm font-medium">No third-party analytics or tracking pixels.</span>
+</li>
+</ul>
+</div>
+</article>
+<!-- Section 2 -->
+<article class="relative pl-8 md:pl-16 border-l border-outline-variant/20">
+<div class="absolute -left-[13px] top-0 w-6 h-6 bg-surface border-4 border-outline-variant rounded-full"></div>
+<h2 class="text-3xl font-bold tracking-tight mb-4">Cryptographic Integrity</h2>
+<p class="text-lg text-on-surface-variant leading-relaxed mb-6">
+                    Our commitment to data sovereignty means that even we cannot access your records. If you lose your master key, your data is mathematically inaccessible. This is the weight of true ownership.
+                </p>
+<div class="flex flex-wrap gap-3">
+<span class="px-4 py-2 bg-surface-container-highest rounded-full text-xs font-bold tracking-widest uppercase">No Backdoors</span>
+<span class="px-4 py-2 bg-surface-container-highest rounded-full text-xs font-bold tracking-widest uppercase">Quantum Resistant</span>
+<span class="px-4 py-2 bg-tertiary-fixed-dim text-on-tertiary px-4 py-2 rounded-full text-xs font-bold tracking-widest uppercase">Self-Custody</span>
+</div>
+</article>
+<!-- Section 3 -->
+<article class="relative pl-8 md:pl-16 border-l border-outline-variant/20">
+<div class="absolute -left-[13px] top-0 w-6 h-6 bg-surface border-4 border-outline-variant rounded-full"></div>
+<h2 class="text-3xl font-bold tracking-tight mb-4">The Ethical Exit</h2>
+<p class="text-lg text-on-surface-variant leading-relaxed mb-8">
+                    We don't believe in digital hostage-taking. Your data is always exportable in a standard JSON format. You can leave Ethereal Ledger at any time, taking your history with you, and erasing the local instance with a single cryptographic wipe.
+                </p>
+<!-- Action Card -->
+<div class="bg-primary text-on-primary p-8 rounded-xl shadow-[0_20px_40px_rgba(0,0,0,0.1)]">
+<h4 class="text-xl font-bold mb-2">Audit our source code</h4>
+<p class="text-on-primary/70 text-sm mb-6">Transparency is the bedrock of trust. View our core encryption protocols on our public archival site.</p>
+<button class="bg-surface-container-lowest text-primary px-6 py-3 rounded-xl font-bold text-sm active:scale-95 transition-all">
+                        View Repository
+                    </button>
+</div>
+</article>
+</div>
+<!-- Signature Footer -->
+<footer class="mt-32 pt-16 border-t border-outline-variant/10 text-center">
+<span class="material-symbols-outlined text-4xl text-outline-variant mb-4" data-icon="fingerprint">fingerprint</span>
+<p class="text-sm font-label text-on-surface-variant uppercase tracking-[0.2em] mb-2">Ethereal Ledger Protocol v4.0</p>
+<p class="text-xs text-outline italic">Est. 2024 • Built for the Private Individual</p>
+</footer>
+</main>
+<!-- Bottom Navigation (Shared Component Mapping - Hidden on this focused screen per rules) -->
+<!-- Rule applied: "Suppress the navigation shell if the page intent is Task-Focused / Back action implies temporary departure" -->
+<!-- Floating Back Button (Contextual Replacement) -->
+<div class="fixed bottom-8 left-1/2 -translate-x-1/2 md:hidden">
+<button class="bg-primary text-on-primary px-8 py-4 rounded-full shadow-2xl flex items-center gap-2 font-bold active:scale-90 transition-all">
+<span class="material-symbols-outlined" data-icon="arrow_back">arrow_back</span>
+            Return to Vault
+        </button>
+</div>
+</body></html>

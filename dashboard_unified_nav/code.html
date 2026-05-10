@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "inverse-surface": "#2f3131",
+                    "on-secondary-fixed-variant": "#3b3b3b",
+                    "primary": "#000000",
+                    "on-secondary-fixed": "#1b1c1c",
+                    "primary-fixed-dim": "#474646",
+                    "surface": "#f9f9f9",
+                    "surface-dim": "#dadada",
+                    "surface-container-low": "#f3f3f3",
+                    "tertiary": "#4e3800",
+                    "on-tertiary-fixed": "#ffffff",
+                    "on-surface": "#1a1c1c",
+                    "secondary-container": "#d6d4d3",
+                    "on-surface-variant": "#474747",
+                    "secondary-fixed": "#c8c6c6",
+                    "error": "#ba1a1a",
+                    "surface-container-highest": "#e2e2e2",
+                    "on-primary-fixed": "#ffffff",
+                    "secondary": "#5f5e5e",
+                    "on-secondary-container": "#1b1c1c",
+                    "on-primary": "#e5e2e1",
+                    "surface-tint": "#5f5e5e",
+                    "surface-container-lowest": "#ffffff",
+                    "secondary-fixed-dim": "#acabab",
+                    "surface-container-high": "#e8e8e8",
+                    "background": "#f9f9f9",
+                    "outline": "#777777",
+                    "primary-container": "#3c3b3b",
+                    "on-secondary": "#ffffff",
+                    "surface-bright": "#f9f9f9",
+                    "tertiary-container": "#956e00",
+                    "surface-variant": "#e2e2e2",
+                    "tertiary-fixed": "#795900",
+                    "on-primary-container": "#ffffff",
+                    "tertiary-fixed-dim": "#5c4300",
+                    "inverse-on-surface": "#f1f1f1",
+                    "error-container": "#ffdad6",
+                    "inverse-primary": "#c8c6c5",
+                    "surface-container": "#eeeeee",
+                    "on-error-container": "#410002",
+                    "on-tertiary-container": "#ffffff",
+                    "primary-fixed": "#5f5e5e",
+                    "on-tertiary-fixed-variant": "#ffdfa0",
+                    "on-tertiary": "#ffdfa0",
+                    "outline-variant": "#c6c6c6",
+                    "on-primary-fixed-variant": "#e5e2e1",
+                    "on-background": "#1a1c1c",
+                    "on-error": "#ffffff"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .pb-safe { padding-bottom: env(safe-area-inset-bottom); }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, .brand-font { font-family: 'Manrope', sans-serif; }
+    </style>
+</head>
+<body class="bg-surface text-on-surface min-h-screen font-body">
+<!-- TopAppBar -->
+<header class="sticky top-0 w-full z-50 bg-white/80 dark:bg-stone-900/80 backdrop-blur-xl flex justify-between items-center px-6 py-4">
+<button aria-label="Open menu" class="text-stone-950 dark:text-stone-50 hover:opacity-70 transition-opacity active:scale-95">
+<span class="material-symbols-outlined">menu</span>
+</button>
+<h1 class="font-headline font-black text-xl text-stone-950 dark:text-stone-50 tracking-tight">Ethereal Ledger</h1>
+<div class="w-9 h-9 rounded-full overflow-hidden bg-stone-200 dark:bg-stone-800 border-2 border-surface-container-highest">
+<img alt="User profile avatar" class="w-full h-full object-cover" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBogOnVnT87O_zY6VlhUVgNxsw56L-iUo92nSTTfEzbEmQDBzXu719wWAXmn03FPWHDUw0Jt5dGX0kQAXsCy2DHmFmmHqebjEICyQBAYTZrsE_SmcQNtsxlFKjuVYthbnXuXQcEnAifI4efqI7nrcX_fWq0hU9xCMyDZM97dHyGxQtje0V_9DOCaAcFewk86qpAzaz7q4wpThrzkfEJaKxrpOcTgHbPADNSk5FdegBmBh2V6vdOoB-f9XbZ-7cQ7OjeLNKo946cJxek"/>
+</div>
+</header>
+<main class="max-w-2xl mx-auto px-6 py-8 pb-48">
+<!-- Privacy Badge -->
+<div class="mb-12 flex justify-start">
+<div class="bg-surface-container-low px-4 py-1.5 rounded-full flex items-center gap-2">
+<span class="material-symbols-outlined text-[14px] text-outline">verified_user</span>
+<span class="text-[10px] font-bold uppercase tracking-[0.15em] text-on-surface-variant font-label">Local Storage Only</span>
+</div>
+</div>
+<!-- Total Monthly Burn (Command Center Hero) -->
+<section class="mb-16">
+<p class="text-[11px] font-bold uppercase tracking-[0.2em] text-on-surface-variant mb-2">Total Monthly Burn</p>
+<div class="flex items-baseline gap-2">
+<span class="font-headline font-black text-7xl tracking-tighter text-primary">$145.50</span>
+<span class="font-headline font-bold text-xl text-outline-variant">USD</span>
+</div>
+</section>
+<!-- Upcoming Timeline Header -->
+<section class="mb-8 flex justify-between items-end">
+<div class="space-y-1">
+<h2 class="font-headline font-extrabold text-2xl tracking-tight">Upcoming Timeline</h2>
+<p class="text-sm text-on-surface-variant opacity-70">Sequential renewals for the next 30 days.</p>
+</div>
+<button aria-label="View full calendar" class="text-xs font-bold underline underline-offset-4 decoration-primary/20 hover:decoration-primary transition-all p-1">View Full Calendar</button>
+</section>
+<!-- Timeline Cards -->
+<div class="space-y-6">
+<!-- Priority Renewal (Amber Accent) -->
+<div class="bg-surface-container-lowest p-6 rounded-xl relative overflow-hidden group border border-transparent hover:border-surface-container-high transition-colors">
+<!-- Highlight Indicator -->
+<div class="absolute top-0 left-0 bottom-0 w-1.5 bg-[#FFBF00]"></div>
+<div class="flex justify-between items-start">
+<div class="flex gap-4">
+<div class="w-12 h-12 bg-surface-container-low rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">movie</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-lg">Netflix</h3>
+<div class="flex items-center gap-2 mt-1">
+<span class="bg-tertiary-fixed-dim text-on-tertiary px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider">Urgent</span>
+<span class="text-sm font-bold text-primary">$19.99<span class="font-normal text-on-surface-variant">/mo</span></span>
+</div>
+</div>
+</div>
+<div class="text-right">
+<p class="text-[10px] font-bold uppercase tracking-widest text-[#795900]">Renews in 2 days</p>
+<p class="text-xs text-outline mt-1 font-medium">May 24, 2024</p>
+</div>
+</div>
+</div>
+<!-- Standard Renewals -->
+<button aria-label="View Spotify details" class="w-full text-left bg-surface-container-low p-6 rounded-xl hover:bg-surface-container-high transition-colors group">
+<div class="flex justify-between items-start">
+<div class="flex gap-4">
+<div class="w-12 h-12 bg-surface-container-lowest rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">music_note</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-lg text-on-surface">Spotify</h3>
+<p class="text-sm font-bold text-primary mt-1">$10.99<span class="font-normal text-on-surface-variant">/mo</span></p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">In 8 days</p>
+<p class="text-xs text-outline mt-1 font-medium">May 30, 2024</p>
+</div>
+</div>
+</button>
+<button aria-label="View iCloud+ details" class="w-full text-left bg-surface-container-low p-6 rounded-xl hover:bg-surface-container-high transition-colors group">
+<div class="flex justify-between items-start">
+<div class="flex gap-4">
+<div class="w-12 h-12 bg-surface-container-lowest rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">cloud</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-lg text-on-surface">iCloud+</h3>
+<p class="text-sm font-bold text-primary mt-1">$2.99<span class="font-normal text-on-surface-variant">/mo</span></p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">In 14 days</p>
+<p class="text-xs text-outline mt-1 font-medium">June 5, 2024</p>
+</div>
+</div>
+</button>
+<button aria-label="View GitHub Pro details" class="w-full text-left bg-surface-container-low p-6 rounded-xl hover:bg-surface-container-high transition-colors group">
+<div class="flex justify-between items-start">
+<div class="flex gap-4">
+<div class="w-12 h-12 bg-surface-container-lowest rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">terminal</span>
+</div>
+<div>
+<h3 class="font-headline font-bold text-lg text-on-surface">GitHub Pro</h3>
+<p class="text-sm font-bold text-primary mt-1">$4.00<span class="font-normal text-on-surface-variant">/mo</span></p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-[10px] font-bold uppercase tracking-widest text-on-surface-variant">In 21 days</p>
+<p class="text-xs text-outline mt-1 font-medium">June 12, 2024</p>
+</div>
+</div>
+</button>
+</div>
+<!-- Insights Bento Fragment -->
+<section class="mt-16 grid grid-cols-2 gap-4">
+<div class="col-span-2 md:col-span-1 bg-surface-container-low p-6 rounded-xl aspect-square flex flex-col justify-between">
+<span class="material-symbols-outlined text-primary text-3xl">analytics</span>
+<div>
+<p class="text-[11px] font-bold uppercase tracking-[0.2em] text-on-surface-variant">Pulse Trend</p>
+<h4 class="font-headline font-bold text-xl">+4% <span class="text-sm font-normal opacity-50">vs last mo</span></h4>
+</div>
+</div>
+<div class="col-span-2 md:col-span-1 bg-surface-container-lowest p-6 rounded-xl aspect-square flex flex-col justify-between border border-surface-container-high">
+<span class="material-symbols-outlined text-primary text-3xl">inventory_2</span>
+<div>
+<p class="text-[11px] font-bold uppercase tracking-[0.2em] text-on-surface-variant">Active Subscriptions</p>
+<h4 class="font-headline font-bold text-xl">12 Units</h4>
+</div>
+</div>
+</section>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-6 pb-6 pt-3 bg-white/80 dark:bg-stone-900/80 backdrop-blur-xl rounded-t-3xl z-50 shadow-[0_-20px_40px_rgba(0,0,0,0.04)]">
+<a aria-label="Dashboard" class="flex flex-col items-center justify-center bg-stone-100 dark:bg-stone-800 text-stone-900 dark:text-stone-50 rounded-xl px-4 py-1 transition-all active:scale-95 duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined">dashboard</span>
+<span class="font-body font-bold uppercase text-[10px] tracking-tighter mt-0.5">Dashboard</span>
+</a>
+<a aria-label="Pulse" class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-500 hover:text-amber-500 dark:hover:text-amber-400 transition-colors active:scale-95 duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined">insights</span>
+<span class="font-body font-bold uppercase text-[10px] tracking-tighter mt-0.5">Pulse</span>
+</a>
+<a aria-label="Entry" class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-500 hover:text-amber-500 dark:hover:text-amber-400 transition-colors active:scale-95 duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined text-stone-900 dark:text-stone-50" style="font-variation-settings: 'FILL' 1;">add_circle</span>
+<span class="font-body font-bold uppercase text-[10px] tracking-tighter mt-0.5">Entry</span>
+</a>
+<a aria-label="Vault" class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-500 hover:text-amber-500 dark:hover:text-amber-400 transition-colors active:scale-95 duration-200 ease-in-out" href="#">
+<span class="material-symbols-outlined">lock</span>
+<span class="font-body font-bold uppercase text-[10px] tracking-tighter mt-0.5">Vault</span>
+</a>
+</nav>
+</body></html>

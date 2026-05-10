@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-tertiary-container": "#ffffff",
+                    "on-tertiary-fixed-variant": "#ffdfa0",
+                    "primary-fixed": "#5f5e5e",
+                    "outline-variant": "#c6c6c6",
+                    "on-tertiary": "#ffdfa0",
+                    "on-primary-fixed-variant": "#e5e2e1",
+                    "on-background": "#1a1c1c",
+                    "on-error": "#ffffff",
+                    "surface-container-high": "#e8e8e8",
+                    "background": "#f9f9f9",
+                    "primary-container": "#3c3b3b",
+                    "outline": "#777777",
+                    "on-secondary": "#ffffff",
+                    "surface-bright": "#f9f9f9",
+                    "tertiary-container": "#956e00",
+                    "surface-variant": "#e2e2e2",
+                    "tertiary-fixed": "#795900",
+                    "on-primary-container": "#ffffff",
+                    "inverse-primary": "#c8c6c5",
+                    "tertiary-fixed-dim": "#5c4300",
+                    "inverse-on-surface": "#f1f1f1",
+                    "error-container": "#ffdad6",
+                    "on-error-container": "#410002",
+                    "surface-container": "#eeeeee",
+                    "tertiary": "#4e3800",
+                    "secondary-container": "#d6d4d3",
+                    "on-tertiary-fixed": "#ffffff",
+                    "on-surface": "#1a1c1c",
+                    "secondary-fixed": "#c8c6c6",
+                    "error": "#ba1a1a",
+                    "on-surface-variant": "#474747",
+                    "on-primary-fixed": "#ffffff",
+                    "surface-container-highest": "#e2e2e2",
+                    "secondary": "#5f5e5e",
+                    "on-primary": "#e5e2e1",
+                    "on-secondary-container": "#1b1c1c",
+                    "secondary-fixed-dim": "#acabab",
+                    "surface-tint": "#5f5e5e",
+                    "surface-container-lowest": "#ffffff",
+                    "inverse-surface": "#2f3131",
+                    "on-secondary-fixed-variant": "#3b3b3b",
+                    "primary": "#000000",
+                    "on-secondary-fixed": "#1b1c1c",
+                    "primary-fixed-dim": "#474646",
+                    "surface": "#f9f9f9",
+                    "surface-container-low": "#f3f3f3",
+                    "surface-dim": "#dadada"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f9f9f9;
+        }
+        .editorial-shadow {
+            box-shadow: 0 20px 40px rgba(0,0,0, 0.04);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-zinc-50/80 dark:bg-zinc-900/80 backdrop-blur-xl flex justify-between items-center px-6 py-4 w-full">
+<div class="flex items-center gap-4">
+<button class="active:scale-95 transition-transform duration-200 text-zinc-900 dark:text-zinc-100 p-2 hover:bg-zinc-200/50 dark:hover:bg-zinc-800/50 rounded-full">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<h1 class="font-['Manrope'] font-bold tracking-tight text-xl text-zinc-900 dark:text-zinc-50">Ethereal Ledger</h1>
+</div>
+<div class="h-10 w-10 rounded-full bg-surface-container-highest overflow-hidden">
+<img alt="User profile avatar" class="w-full h-full object-cover" data-alt="Minimalist studio portrait of a professional individual with soft side lighting and a neutral gray background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDkbdhYcMScye1DOX6_2maODhWTHK_hWD-6SdVO7r8k95HvFVMEk4KY0CC14V8ki4tBuv4agUNlQ3bWYpi8jsa7-L1kWaZQI7ggCMmMpguI61Y-tWUwqjWqBmZm0WUTJhMjHOBdgnBVo2wUSZuR_vXevljvWbSLHzhAvhV_FxeDLTGQf5iHVDRq6AocbU7hWDVYumyDHp33F7tNMgePvJVhigq-0Eub27SkEW0DZmsxbm92GavPhXW3VvU5kNdQsHe_5r-jHlrw0p_"/>
+</div>
+</header>
+<!-- Main Content Canvas -->
+<main class="flex-grow pt-28 pb-12 px-6 max-w-2xl mx-auto w-full">
+<!-- Hero Section / Identity -->
+<section class="mb-16">
+<div class="mb-8">
+<span class="font-['Inter'] text-[11px] font-semibold tracking-widest uppercase text-tertiary mb-2 block">Archive Metadata</span>
+<h2 class="font-headline font-extrabold text-5xl tracking-tighter text-primary mb-2">v2.4.0</h2>
+<div class="h-1 w-12 bg-primary rounded-full"></div>
+</div>
+<div class="surface-container-low rounded-full p-12 relative overflow-hidden">
+<div class="relative z-10">
+<p class="font-headline text-2xl leading-relaxed text-on-surface-variant font-medium italic">
+                        "We reject the frantic pace of the attention economy. Ethereal Ledger is built on the philosophy of <span class="text-primary font-bold">Digital Calm</span>—a monastic approach to personal data where privacy is not a feature, but a sanctuary."
+                    </p>
+</div>
+<!-- Subtle texture or background decoration -->
+<div class="absolute -right-10 -bottom-10 opacity-5">
+<span class="material-symbols-outlined text-[200px]" style="font-variation-settings: 'FILL' 1;">shield</span>
+</div>
+</div>
+</section>
+<!-- Mission Statement & Values -->
+<section class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
+<div class="space-y-4">
+<h3 class="font-headline font-bold text-lg tracking-tight">The Archival Goal</h3>
+<p class="font-body text-on-surface-variant leading-relaxed">
+                    Our system treats your subscriptions and digital footprint like premium stationery: tactile, spacious, and authoritative. We eliminate the noise so you can focus on clarity.
+                </p>
+</div>
+<div class="space-y-4">
+<h3 class="font-headline font-bold text-lg tracking-tight">Zero-Shadow Logic</h3>
+<p class="font-body text-on-surface-variant leading-relaxed">
+                    By utilizing tonal layering and intentional asymmetry, we create depth without the clutter of traditional UI patterns. Every pixel serves a purpose.
+                </p>
+</div>
+</section>
+<!-- Image Spotlight -->
+<section class="mb-16">
+<div class="rounded-full overflow-hidden aspect-[21/9] bg-surface-container-high relative">
+<img class="w-full h-full object-cover grayscale brightness-110 contrast-125" data-alt="Ultra minimalist desk setup with a single ceramic lamp, a stack of white books, and soft morning sunlight casting long shadows" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDbArk0PT8hdL5kPmURQ3T9YGgvJ3y2SiMo0BOuFPtrfcCSEAHXvc2O46Vqfgf4s5qk9hMqDnKo4fDFyYOQUFJKI7cQ2coa20jII1KJnC3YNmbwn_uPp-MvgXwq-tvecTtR7a6kCWmy8YD14cIft_yhUFJ4lW9uVFHKtAhrj6P0UV2GxkpYrHnU9miu9zS7-ehOkOq3dPwkDAvlXgxNJcx79d4I2gZw-Fp_5IA9nldqZQ-GezdWHfTvR7xNTkFG0tWs8HnHEhbJdL6-"/>
+<div class="absolute inset-0 bg-primary/5"></div>
+</div>
+</section>
+<!-- Links and Governance -->
+<section class="space-y-12">
+<div>
+<h3 class="font-headline font-bold text-sm tracking-widest uppercase text-outline mb-6">Legal Framework</h3>
+<div class="flex flex-col gap-6">
+<a class="group flex items-center justify-between py-4 border-b border-outline-variant/20" href="#">
+<span class="font-headline font-bold text-xl group-hover:text-tertiary transition-colors">Privacy Policy</span>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+<a class="group flex items-center justify-between py-4 border-b border-outline-variant/20" href="#">
+<span class="font-headline font-bold text-xl group-hover:text-tertiary transition-colors">Terms of Service</span>
+<span class="material-symbols-outlined text-outline group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</a>
+</div>
+</div>
+<div class="pt-8 flex flex-col items-center text-center">
+<span class="material-symbols-outlined text-tertiary mb-4" style="font-variation-settings: 'FILL' 1;">verified_user</span>
+<p class="font-body text-sm text-outline">
+                    © 2024 Ethereal Ledger. <br/>
+                    Crafted for the focused mind.
+                </p>
+</div>
+</section>
+</main>
+<!-- Navigation suppressed per relevance check: this is a focused "About" sub-page with a back action -->
+</body></html>

@@ -1,0 +1,40 @@
+{
+  "expo": {
+    "name": "Ethereal Ledger",
+    "slug": "ethereal-ledger",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#f9f9f9"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.ethereal.ledger"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#f9f9f9"
+      },
+      "package": "com.ethereal.ledger"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [],
+    "extra": {
+      "apiUrl": "http://172.20.10.7:3000",
+      "eas": {
+        "projectId": "01b7958c-98b9-4868-86b6-5b39f20bd06a"
+      }
+    },
+    "owner": "tharusha2004"
+  }
+}

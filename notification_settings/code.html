@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Ethereal Ledger | Notifications</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary": "#e5e2e1",
+                    "secondary-fixed": "#c8c6c6",
+                    "on-secondary-container": "#1b1c1c",
+                    "tertiary": "#4e3800",
+                    "primary": "#000000",
+                    "surface-container-high": "#e8e8e8",
+                    "on-primary-container": "#ffffff",
+                    "surface-container-highest": "#e2e2e2",
+                    "surface-variant": "#e2e2e2",
+                    "on-tertiary-fixed-variant": "#ffdfa0",
+                    "tertiary-fixed": "#795900",
+                    "inverse-primary": "#c8c6c5",
+                    "background": "#f9f9f9",
+                    "inverse-surface": "#2f3131",
+                    "surface": "#f9f9f9",
+                    "surface-container-low": "#f3f3f3",
+                    "inverse-on-surface": "#f1f1f1",
+                    "secondary-container": "#d6d4d3",
+                    "on-secondary": "#ffffff",
+                    "tertiary-container": "#956e00",
+                    "on-secondary-fixed-variant": "#3b3b3b",
+                    "secondary-fixed-dim": "#acabab",
+                    "on-primary-fixed-variant": "#e5e2e1",
+                    "surface-bright": "#f9f9f9",
+                    "error": "#ba1a1a",
+                    "outline-variant": "#c6c6c6",
+                    "on-primary-fixed": "#ffffff",
+                    "surface-container": "#eeeeee",
+                    "surface-container-lowest": "#ffffff",
+                    "on-tertiary-fixed": "#ffffff",
+                    "on-secondary-fixed": "#1b1c1c",
+                    "outline": "#777777",
+                    "on-error-container": "#410002",
+                    "on-error": "#ffffff",
+                    "error-container": "#ffdad6",
+                    "secondary": "#5f5e5e",
+                    "tertiary-fixed-dim": "#5c4300",
+                    "primary-container": "#3c3b3b",
+                    "on-tertiary": "#ffdfa0",
+                    "on-surface-variant": "#474747",
+                    "on-tertiary-container": "#ffffff",
+                    "on-surface": "#1a1c1c",
+                    "surface-tint": "#5f5e5e",
+                    "primary-fixed-dim": "#474646",
+                    "primary-fixed": "#5f5e5e",
+                    "surface-dim": "#dadada",
+                    "on-background": "#1a1c1c"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .toggle-checkbox:checked {
+            right: 0;
+            border-color: transparent;
+        }
+        .toggle-checkbox:checked + .toggle-label {
+            background-color: #000000;
+        }
+        .custom-scrollbar::-webkit-scrollbar {
+            width: 4px;
+        }
+        .custom-scrollbar::-webkit-scrollbar-track {
+            background: #f3f3f3;
+        }
+        .custom-scrollbar::-webkit-scrollbar-thumb {
+            background: #e2e2e2;
+            border-radius: 10px;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-surface font-body selection:bg-amber-100 selection:text-amber-900">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-white/80 dark:bg-stone-900/80 backdrop-blur-xl flex justify-between items-center px-6 h-16 w-full max-w-none">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-amber-500 dark:text-amber-400" data-icon="shield">shield</span>
+<h1 class="text-xl font-black text-stone-900 dark:text-stone-50 uppercase tracking-widest font-headline">Ethereal Ledger</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined p-2 rounded-full hover:bg-stone-100 dark:hover:bg-stone-800 transition-colors text-stone-400 dark:text-stone-500" data-icon="notifications">notifications</button>
+<div class="w-8 h-8 rounded-full bg-surface-container-highest flex items-center justify-center overflow-hidden">
+<img alt="User" class="w-full h-full object-cover" data-alt="close up of a professional person with a friendly expression in soft natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC6-OElanzcqaHFHvMisKV4oQU2G_mvtCue3nlu-T3vgzqo2mxZZz0ECV4T5H751jEHo2MxFGvwJW82cU_GAt-tWcmFNL_qpDK4RFJJBjVpL6bH4J-GrnkkYcfoa1LyHSxjllSpWiQmsJz3JTVktgFYrTa2g814F70_ifWiw32-qPGknQcxUbxeVGgIZTl-ttz6x_6O37lJl5mx8Mx9jqUdZtU4_tGMc-OkA4aRWB2lEix5UKwubikHyP7Hn9PoP24VMWVEMEU794eg"/>
+</div>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-4xl mx-auto">
+<!-- Title & Subtitle Asymmetric Layout -->
+<section class="mb-12 pl-4">
+<h2 class="text-4xl font-headline font-extrabold tracking-tight text-on-surface mb-2">Notification Preferences</h2>
+<p class="text-on-surface-variant font-medium max-w-md">Refine your archival alerts. Silence the noise, preserve the essentials.</p>
+</section>
+<!-- Bento Grid Layout for Controls -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Renewal Reminders Section (Large Card) -->
+<div class="md:col-span-8 bg-surface-container-lowest rounded-xl p-8 transition-all hover:bg-white">
+<div class="flex items-center gap-4 mb-8">
+<div class="w-12 h-12 bg-surface-container-low rounded-xl flex items-center justify-center">
+<span class="material-symbols-outlined text-primary" data-icon="event_repeat">event_repeat</span>
+</div>
+<div>
+<h3 class="text-xl font-headline font-bold">Renewal Reminders</h3>
+<p class="text-sm text-on-surface-variant">Stay ahead of subscription cycles.</p>
+</div>
+</div>
+<div class="space-y-6">
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-xl">
+<div class="flex items-center gap-4">
+<span class="text-sm font-bold uppercase tracking-tighter text-on-surface">3 Days Prior</span>
+</div>
+<div class="relative inline-block w-12 mr-2 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 border-surface-container-highest appearance-none cursor-pointer checked:right-0 right-6 duration-200" id="rem-3" name="toggle" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-surface-container-highest cursor-pointer" for="rem-3"></label>
+</div>
+</div>
+<div class="flex items-center justify-between p-4 bg-surface-container-low rounded-xl">
+<div class="flex items-center gap-4">
+<span class="text-sm font-bold uppercase tracking-tighter text-on-surface">1 Day Prior</span>
+</div>
+<div class="relative inline-block w-12 mr-2 align-middle select-none transition duration-200 ease-in">
+<input checked="" class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 border-surface-container-highest appearance-none cursor-pointer checked:right-0 right-6 duration-200" id="rem-1" name="toggle" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-surface-container-highest cursor-pointer" for="rem-1"></label>
+</div>
+</div>
+<div class="flex items-center justify-between p-4 border border-outline-variant/20 rounded-xl">
+<div class="flex items-center gap-4">
+<span class="text-sm font-bold uppercase tracking-tighter text-on-surface-variant">Same Day</span>
+</div>
+<div class="relative inline-block w-12 mr-2 align-middle select-none transition duration-200 ease-in">
+<input class="toggle-checkbox absolute block w-6 h-6 rounded-full bg-white border-4 border-surface-container-highest appearance-none cursor-pointer checked:right-0 right-6 duration-200" id="rem-0" name="toggle" type="checkbox"/>
+<label class="toggle-label block overflow-hidden h-6 rounded-full bg-surface-container-highest cursor-pointer" for="rem-0"></label>
+</div>
+</div>
+</div>
+</div>
+<!-- Weekly Reports (Tall Card) -->
+<div class="md:col-span-4 bg-surface-container-low rounded-xl p-8 flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 bg-surface-container-lowest rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary" data-icon="analytics">analytics</span>
+</div>
+<h3 class="text-xl font-headline font-bold mb-2">Weekly Reports</h3>
+<p class="text-sm text-on-surface-variant mb-6 leading-relaxed">A comprehensive digest of your ledger's pulse delivered every Monday.</p>
+</div>
+<div class="space-y-4">
+<label class="flex items-center gap-3 cursor-pointer group">
+<div class="w-5 h-5 rounded border-2 border-primary flex items-center justify-center group-hover:bg-primary/5 transition-colors">
+<div class="w-2.5 h-2.5 bg-primary rounded-sm"></div>
+</div>
+<span class="text-xs font-bold uppercase tracking-widest">Email Digest</span>
+</label>
+<label class="flex items-center gap-3 cursor-pointer group opacity-40">
+<div class="w-5 h-5 rounded border-2 border-outline-variant flex items-center justify-center group-hover:bg-primary/5 transition-colors">
+</div>
+<span class="text-xs font-bold uppercase tracking-widest">Push Summary</span>
+</label>
+</div>
+</div>
+<!-- Security Alerts (Horizontal Highlight Card) -->
+<div class="md:col-span-12 bg-primary text-on-primary rounded-xl p-8 flex flex-col md:flex-row md:items-center justify-between gap-6">
+<div class="flex items-center gap-6">
+<div class="w-14 h-14 bg-amber-500 rounded-full flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-primary font-bold" data-icon="lock_open" style="font-variation-settings: 'FILL' 1;">lock_open</span>
+</div>
+<div>
+<h3 class="text-xl font-headline font-bold text-white tracking-wide">Security Alerts</h3>
+<p class="text-stone-400 text-sm">Critical updates regarding vault access and credential shifts.</p>
+</div>
+</div>
+<div class="flex items-center gap-4 bg-stone-900 p-4 rounded-xl">
+<span class="text-[10px] font-bold uppercase tracking-[0.2em] text-stone-500">Protection Active</span>
+<div class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></div>
+<button class="bg-white text-black px-6 py-2 rounded-full text-xs font-bold uppercase tracking-widest hover:bg-amber-400 transition-colors">Configure</button>
+</div>
+</div>
+<!-- Subtle Metadata / Hint -->
+<div class="md:col-span-12 px-4 py-2 flex justify-between items-center opacity-60">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-sm" data-icon="info">info</span>
+<span class="text-[10px] font-bold uppercase tracking-tighter">Last synced: 2 minutes ago</span>
+</div>
+<button class="text-[10px] font-bold uppercase tracking-widest underline decoration-2 decoration-primary/20 hover:decoration-primary/100 transition-all">Reset to Defaults</button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full flex justify-around items-center px-4 pb-6 pt-3 bg-white/80 dark:bg-stone-900/80 backdrop-blur-xl z-50 rounded-t-3xl shadow-[0_-20px_40px_rgba(0,0,0,0.04)]">
+<div class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-500 px-4 py-1 hover:text-amber-600 dark:hover:text-amber-300 transition-colors">
+<span class="material-symbols-outlined mb-1" data-icon="dashboard">dashboard</span>
+<span class="font-['Inter'] text-[10px] font-bold uppercase tracking-tighter">Dashboard</span>
+</div>
+<div class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-500 px-4 py-1 hover:text-amber-600 dark:hover:text-amber-300 transition-colors">
+<span class="material-symbols-outlined mb-1" data-icon="insights">insights</span>
+<span class="font-['Inter'] text-[10px] font-bold uppercase tracking-tighter">Pulse</span>
+</div>
+<div class="flex flex-col items-center justify-center text-stone-400 dark:text-stone-500 px-4 py-1 hover:text-amber-600 dark:hover:text-amber-300 transition-colors">
+<span class="material-symbols-outlined mb-1" data-icon="add_circle">add_circle</span>
+<span class="font-['Inter'] text-[10px] font-bold uppercase tracking-tighter">Entry</span>
+</div>
+<!-- Active Tab: Vault/Settings context -->
+<div class="flex flex-col items-center justify-center text-stone-900 dark:text-stone-50 bg-stone-100 dark:bg-stone-800 rounded-xl px-4 py-1 active:scale-90 transition-transform">
+<span class="material-symbols-outlined mb-1 text-amber-500" data-icon="lock" style="font-variation-settings: 'FILL' 1;">lock</span>
+<span class="font-['Inter'] text-[10px] font-bold uppercase tracking-tighter">Vault</span>
+</div>
+</nav>
+</body></html>

@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700;800&amp;family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "surface": "#f9f9f9",
+                    "outline-variant": "#c6c6c6",
+                    "error": "#ba1a1a",
+                    "secondary-fixed-dim": "#acabab",
+                    "surface-bright": "#f9f9f9",
+                    "inverse-primary": "#c8c6c5",
+                    "on-tertiary-fixed-variant": "#ffdfa0",
+                    "surface-dim": "#dadada",
+                    "outline": "#777777",
+                    "on-tertiary-container": "#ffffff",
+                    "primary-container": "#3c3b3b",
+                    "on-secondary-fixed-variant": "#3b3b3b",
+                    "tertiary-fixed-dim": "#5c4300",
+                    "on-surface-variant": "#474747",
+                    "surface-variant": "#e2e2e2",
+                    "primary-fixed-dim": "#474646",
+                    "on-tertiary-fixed": "#ffffff",
+                    "on-secondary-fixed": "#1b1c1c",
+                    "surface-container-low": "#f3f3f3",
+                    "on-primary": "#e5e2e1",
+                    "inverse-on-surface": "#f1f1f1",
+                    "secondary": "#5f5e5e",
+                    "on-secondary-container": "#1b1c1c",
+                    "on-error-container": "#410002",
+                    "inverse-surface": "#2f3131",
+                    "on-secondary": "#ffffff",
+                    "surface-container-highest": "#e2e2e2",
+                    "secondary-container": "#d6d4d3",
+                    "surface-container-lowest": "#ffffff",
+                    "primary": "#000000",
+                    "surface-container-high": "#e8e8e8",
+                    "error-container": "#ffdad6",
+                    "tertiary-container": "#956e00",
+                    "on-tertiary": "#ffdfa0",
+                    "on-error": "#ffffff",
+                    "on-background": "#1a1c1c",
+                    "on-primary-container": "#ffffff",
+                    "on-primary-fixed": "#ffffff",
+                    "surface-container": "#eeeeee",
+                    "background": "#f9f9f9",
+                    "surface-tint": "#5f5e5e",
+                    "secondary-fixed": "#c8c6c6",
+                    "on-surface": "#1a1c1c",
+                    "tertiary-fixed": "#795900",
+                    "on-primary-fixed-variant": "#e5e2e1",
+                    "primary-fixed": "#5f5e5e",
+                    "tertiary": "#4e3800"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bg-glass {
+            backdrop-filter: blur(20px);
+        }
+        .tap-highlight-none {
+            -webkit-tap-highlight-color: transparent;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopAppBar -->
+<header class="fixed top-0 w-full z-50 bg-stone-50/80 backdrop-blur-xl flex items-center justify-between px-6 py-4 w-full">
+<div class="flex items-center gap-3">
+<span class="font-manrope font-black tracking-tighter text-stone-900 text-xl">Ethereal Ledger</span>
+</div>
+<div class="flex items-center gap-4">
+<button class="text-stone-900 material-symbols-outlined hover:opacity-80 transition-opacity scale-95 duration-200 transition-transform">close</button>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-2xl mx-auto min-h-screen flex flex-col items-center">
+<!-- Illustration Section -->
+<div class="mb-12 relative">
+<div class="w-32 h-32 bg-surface-container-low rounded-full flex items-center justify-center relative overflow-hidden">
+<span class="material-symbols-outlined text-stone-900 text-5xl z-10" style="font-variation-settings: 'FILL' 1;">shield</span>
+<div class="absolute inset-0 bg-gradient-to-tr from-amber-500/10 to-transparent opacity-50"></div>
+</div>
+<div class="absolute -top-2 -right-2 w-8 h-8 bg-amber-500 rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-sm" style="font-variation-settings: 'FILL' 1;">lock</span>
+</div>
+</div>
+<!-- Headline & Editorial Space -->
+<div class="text-center mb-12">
+<h1 class="font-headline font-extrabold text-4xl md:text-5xl tracking-tight text-primary mb-4">Unlock the Full Sanctuary</h1>
+<p class="font-body text-on-surface-variant text-lg leading-relaxed max-w-md mx-auto">
+                Support independent, privacy-first tools and access advanced financial insights.
+            </p>
+</div>
+<!-- Features Bento-Lite -->
+<div class="w-full grid grid-cols-1 md:grid-cols-2 gap-4 mb-12">
+<div class="p-5 bg-surface-container-low rounded-xl flex items-start gap-4">
+<span class="material-symbols-outlined text-amber-500 mt-0.5">check_circle</span>
+<div>
+<p class="font-bold text-sm tracking-tight text-primary">Unlimited Subscription Tracking</p>
+</div>
+</div>
+<div class="p-5 bg-surface-container-low rounded-xl flex items-start gap-4">
+<span class="material-symbols-outlined text-amber-500 mt-0.5">check_circle</span>
+<div>
+<p class="font-bold text-sm tracking-tight text-primary">Advanced Pulse Analytics</p>
+</div>
+</div>
+<div class="p-5 bg-surface-container-low rounded-xl flex items-start gap-4">
+<span class="material-symbols-outlined text-amber-500 mt-0.5">check_circle</span>
+<div>
+<p class="font-bold text-sm tracking-tight text-primary">Custom Category Tagging</p>
+</div>
+</div>
+<div class="p-5 bg-surface-container-low rounded-xl flex items-start gap-4">
+<span class="material-symbols-outlined text-amber-500 mt-0.5">check_circle</span>
+<div>
+<p class="font-bold text-sm tracking-tight text-primary">Priority Vault Backups</p>
+</div>
+</div>
+</div>
+<!-- Pricing Options -->
+<div class="w-full space-y-4 mb-12">
+<!-- Best Value Option -->
+<button class="w-full text-left group transition-all">
+<div class="p-6 rounded-xl border-2 border-primary bg-surface-container-lowest flex items-center justify-between group-active:scale-95 transition-transform">
+<div class="flex items-center gap-4">
+<div class="w-5 h-5 rounded-full border-4 border-primary flex items-center justify-center">
+<div class="w-2 h-2 rounded-full bg-primary"></div>
+</div>
+<div>
+<div class="flex items-center gap-2 mb-1">
+<span class="font-headline font-bold text-xl text-primary">Guardian</span>
+<span class="bg-amber-500 text-on-primary text-[10px] font-black uppercase px-2 py-0.5 rounded-full tracking-widest">Best Value</span>
+</div>
+<p class="text-on-surface-variant text-sm">$24.99/year</p>
+</div>
+</div>
+<div class="text-right">
+<p class="text-xs text-on-surface-variant">approx.</p>
+<p class="font-bold text-primary">$2.08/mo</p>
+</div>
+</div>
+</button>
+<!-- Regular Option -->
+<button class="w-full text-left group transition-all">
+<div class="p-6 rounded-xl bg-surface-container-low flex items-center justify-between group-active:scale-95 transition-transform">
+<div class="flex items-center gap-4">
+<div class="w-5 h-5 rounded-full border-2 border-outline-variant"></div>
+<div>
+<span class="font-headline font-bold text-xl text-primary">Supporter</span>
+<p class="text-on-surface-variant text-sm">$2.99/mo</p>
+</div>
+</div>
+</div>
+</button>
+</div>
+<!-- CTA Section -->
+<div class="w-full space-y-6 text-center">
+<button class="w-full bg-gradient-to-b from-primary to-primary-container text-on-primary font-headline font-bold py-5 rounded-xl text-lg hover:opacity-90 active:scale-[0.98] transition-all">
+                Subscribe
+            </button>
+<div class="flex items-center justify-center gap-8">
+<a class="text-primary font-label font-bold text-xs uppercase tracking-widest border-b-2 border-primary/20 hover:border-primary/50 transition-colors" href="#">Restore Purchases</a>
+<a class="text-primary font-label font-bold text-xs uppercase tracking-widest border-b-2 border-primary/20 hover:border-primary/50 transition-colors" href="#">Privacy Policy</a>
+</div>
+</div>
+</main>
+<!-- Bottom Navigation Shell Placeholder (Suppressed per task context as Paywall is a task-focused sub-page) -->
+<footer class="mt-auto py-12 px-6 flex justify-center text-on-surface-variant opacity-40">
+<span class="font-headline font-black tracking-tighter text-sm uppercase">Ethereal Ledger — Digital Sanctuary 2.0</span>
+</footer>
+</body></html>
